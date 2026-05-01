@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/WordleDemo/">
+    <file alias="resourcefile.qrc">C:/Users/Thyanaz/Desktop/X/CODE/Qt/WordleDemo/resourcefile.qrc</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,2 @@
+CMakeFiles/appWordleDemo.dir/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/.qt/rcc/qrc_qmake_WordleDemo.cpp.obj: \
+ C:\Users\Thyanaz\Desktop\X\CODE\Qt\WordleDemo\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\.qt\rcc\qrc_qmake_WordleDemo.cpp

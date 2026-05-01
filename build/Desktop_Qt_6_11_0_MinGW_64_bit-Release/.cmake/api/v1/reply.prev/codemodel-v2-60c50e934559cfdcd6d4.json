@@ -1,0 +1,223 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-a24f146d7b65bdd3dbf9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "WordleDemo",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Release-93bde53da2a56a892a57.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Release-fcfe85ea7a2cf0006aed.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Release-b06cf87a4c4c1f28bc7f.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Release-4720a42ef8bc6e4e4210.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Release-5bf9cdc5688395681c53.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWordleDemo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWordleDemo-Release-efdf0700abe3d98ac4a2.json",
+					"name" : "appWordleDemo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWordleDemo_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWordleDemo_autogen-Release-fd83261793458c5898f6.json",
+					"name" : "appWordleDemo_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWordleDemo_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWordleDemo_autogen_timestamp_deps-Release-170699abdd9dc62745dd.json",
+					"name" : "appWordleDemo_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWordleDemo_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWordleDemo_copy_qml-Release-b1c0900b4ec5142d2db9.json",
+					"name" : "appWordleDemo_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWordleDemo_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWordleDemo_copy_res-Release-4758f71137bdcfc429a1.json",
+					"name" : "appWordleDemo_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWordleDemo_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWordleDemo_qmlimportscan-Release-1e7fd6e93a3d0a09ded8.json",
+					"name" : "appWordleDemo_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWordleDemo_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWordleDemo_qmllint-Release-2056043d6362b7960e0d.json",
+					"name" : "appWordleDemo_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWordleDemo_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWordleDemo_qmllint_json-Release-f33b4b237ab7cb25a755.json",
+					"name" : "appWordleDemo_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWordleDemo_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWordleDemo_qmllint_module-Release-2b7d085676a031856dfc.json",
+					"name" : "appWordleDemo_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWordleDemo_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWordleDemo_qmltyperegistration-Release-4b3e0534e278c52e2107.json",
+					"name" : "appWordleDemo_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clean_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clean_qml_context_properties-Release-37059a0150e74d96e614.json",
+					"name" : "clean_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dump_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dump_qml_context_properties-Release-df9e69e7c534fce3c3ca.json",
+					"name" : "dump_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_qmlls_build_ini_file-Release-20425d0296d3c2a726f6.json",
+					"name" : "generate_qmlls_build_ini_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appWordleDemo_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appWordleDemo_aotstats_target-Release-8c8c8af12ae555155f17.json",
+					"name" : "module_appWordleDemo_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/Thyanaz/Desktop/X/CODE/Qt/WordleDemo/build/Desktop_Qt_6_11_0_MinGW_64_bit-Release",
+		"source" : "C:/Users/Thyanaz/Desktop/X/CODE/Qt/WordleDemo"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

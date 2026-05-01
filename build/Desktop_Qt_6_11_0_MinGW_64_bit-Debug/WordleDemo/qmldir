@@ -1,0 +1,6 @@
+module WordleDemo
+typeinfo appWordleDemo.qmltypes
+prefer :/qt/qml/WordleDemo/
+Main 254.0 Main.qml
+depends QtQuick
+
