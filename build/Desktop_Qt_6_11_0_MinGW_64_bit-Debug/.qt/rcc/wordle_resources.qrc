@@ -1,6 +1,0 @@
-<RCC>
-  <qresource prefix="/">
-    <file alias="words.txt">C:/Users/Thyanaz/Desktop/X/CODE/Qt/WordleDemo/words.txt</file>
-  </qresource>
-</RCC>
-

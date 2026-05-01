@@ -1,3 +1,0 @@
-C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\appWordleDemo.dir/objects.a
-C:\Qt\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\appWordleDemo.dir/objects.a @CMakeFiles\appWordleDemo.dir\objects1.rsp
-C:\Qt\Tools\mingw1310_64\bin\g++.exe -O3 -DNDEBUG -mwindows -Wl,--whole-archive CMakeFiles\appWordleDemo.dir/objects.a -Wl,--no-whole-archive -o appWordleDemo.exe -Wl,--out-implib,libappWordleDemo.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\appWordleDemo.dir\linkLibs.rsp
